@@ -1,6 +1,6 @@
 [package]
 name = "uuid-lite"
-version = "1.10.15"
+version = "1.10.16"
 edition = "2024"
 description = "A minimal random (v4) UUID generator."
 license = "MIT"
@@ -29,4 +29,7 @@ getrandom = "0.4"
 14_7gphDrPJwQoC9DeY2xYJxLOMEkHES5fjyNX5P-F96o = []
 15JjMIqFDgZZw8-S7kX6msvQ = []
 16H0A37G77Mi7cb6SVWhkIZQ = []
+17vXImhr_imVH7h251crXyzO7Onj8m5cJZO9K7adfhDmc = []
+18LQ0p2YlxS5AAFeu90UPZ5-7Onj8m5cJZO9K7adfhDmc = []
+19YD7CC_uF7j4bDnsyfOYmZaUuOGUsQsQBvgqBpKewgf0 = []
 c1zPKEHjYV3HWi30hBCovzECnvnxDJedzD6N5x6H_zUl6yayKoq55dg2pSUvDehdGaaHAWqyrVJLNrTJDpkry3pvblhxKmAQ7bLicxqjWCsl2VqAUqWU4tRYHvzCwQDYdb = []
